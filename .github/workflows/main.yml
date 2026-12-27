@@ -35,6 +35,7 @@ jobs:
       - name: Build Kernel
         run: |
           cd kernel_src
+          curl -LSs "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/next/kernel/setup.sh" | bash -s legacy
           # Set environment for compilation
           export PATH="$PWD/../toolchain/clang/bin:$PATH"
           export ARCH=arm64
